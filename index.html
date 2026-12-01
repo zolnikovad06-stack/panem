@@ -965,6 +965,11 @@ section{overflow-x:clip}
 @media (max-width:999px){.reap-game{grid-template-columns:1fr!important;gap:28px}.reap-game .bowl{max-width:260px;justify-self:center}.quiz,.qres{justify-self:center;max-width:600px}}
 @media (min-width:1000px) and (max-width:1200px){.reap-game{grid-template-columns:minmax(0,340px) minmax(0,1fr)!important}.qr-card{grid-template-columns:110px minmax(0,1fr);gap:18px;padding:18px}}
 @media (max-width:640px){.qr-card{grid-template-columns:1fr;justify-items:center;text-align:center;padding:20px 16px}.qr-seal{width:min(130px,40vw)}.qr-body{justify-items:center}.qr-d{font-size:clamp(1.6rem,8vw,2.2rem)}.qr-read{justify-content:center}.qres .reap-btns{justify-content:center}}
+/* v20 mobile fixes */
+.tip{max-width:min(260px,calc(100% - 16px))}
+@media (max-width:860px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.themes{grid-template-columns:minmax(0,1fr)}}
+.theme{min-width:0}.theme b{overflow-wrap:anywhere}
 </style>
 </head><body>
 
@@ -1672,9 +1677,14 @@ function showTip(d,btn){
   document.getElementById("tipText").textContent = d.tag;
   const px=d.x/MAP_W*100, py=d.y/MAP_H*100;
   tip.hidden=false;
-  tip.classList.toggle("left", px>62);
-  tip.classList.toggle("below", py<16);
-  tip.style.left=px+"%"; tip.style.top=py+"%";
+  tip.classList.remove("left","below");
+  const W=stage.clientWidth,H=stage.clientHeight,sx=px/100*W,sy=py/100*H;
+  const tw=tip.offsetWidth,th=tip.offsetHeight,g=26,m=8,cl=(v,a,b)=>Math.max(a,Math.min(v,b));
+  let x,y;
+  if(sx+g+tw<=W-m){x=sx+g;y=cl(sy-th/2,m,H-th-m);}
+  else if(sx-g-tw>=m){x=sx-g-tw;y=cl(sy-th/2,m,H-th-m);}
+  else{x=cl(sx-tw/2,m,W-tw-m);y=(sy+44+th<=H-m)?sy+44:Math.max(m,sy-44-th);}
+  tip.style.transform="none"; tip.style.left=x+"px"; tip.style.top=y+"px";
 }
 function hideTip(){ tip.hidden=true; stage.querySelectorAll(".spot").forEach(s=>s.classList.remove("on")); }
 const ICONS={
