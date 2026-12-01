@@ -669,8 +669,8 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
 .hero-stage{height:100svh;min-height:560px;max-height:none;background:#100a0e;overflow:hidden;perspective:1200px}
 .hero-stage::after{z-index:6;background:linear-gradient(180deg,rgba(9,6,6,.6) 0%,transparent 16%,transparent 74%,var(--night) 100%),radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.65) 100%)}
 .hl{position:absolute;inset:-3%;background:center/cover no-repeat;will-change:transform}
-.hl-bg{z-index:0;background-image:url("images/blur-hero-bg.webp");transform:translate3d(calc(var(--mx,0)*-6px),calc(var(--my,0)*-4px + var(--sy,0)*.15px),0) scale(1.04)}
-.hl-fg{z-index:4;background-image:url("images/hero-fg.webp");transform:translate3d(calc(var(--mx,0)*-20px),calc(var(--my,0)*-12px - var(--sy,0)*.12px),0) scale(1.04)}
+.hl-bg{z-index:0;background-image:url("blur-hero-bg.webp");transform:translate3d(calc(var(--mx,0)*-6px),calc(var(--my,0)*-4px + var(--sy,0)*.15px),0) scale(1.04)}
+.hl-fg{z-index:4;background-image:url("hero-fg.webp");transform:translate3d(calc(var(--mx,0)*-20px),calc(var(--my,0)*-12px - var(--sy,0)*.12px),0) scale(1.04)}
 .hero-stage #embers{z-index:5}
 .hero-stage .kicker{z-index:7}
 .hero-stage h1.hero-title{z-index:3;top:59.5%;background:none;display:grid;justify-items:center;gap:0;font-size:min(16.5svh,12.5vw);line-height:.84;letter-spacing:.05em;font-weight:700;transform:translate3d(calc(var(--mx,0)*-12px),calc(var(--my,0)*-8px - var(--sy,0)*.3px),0)}
@@ -880,10 +880,10 @@ section{overflow-x:clip}
 @media (prefers-reduced-motion: reduce){.grain{animation:none}.cv-photo{transition:none}}
 /* бумажка жатвы */
 .slip-paper{background:none;padding:0;box-shadow:none;border-radius:0;transform:none;animation:none;display:block;width:min(480px,100%);aspect-ratio:960/720;position:relative;perspective:1400px;filter:drop-shadow(0 22px 40px rgba(0,0,0,.65)) drop-shadow(0 0 50px rgba(255,140,60,.18))}
-.sp-half{position:absolute;left:0;right:0;background:url("images/slip.webp") no-repeat;background-size:100% auto}
+.sp-half{position:absolute;left:0;right:0;background:url("slip.webp") no-repeat;background-size:100% auto}
 .sp-bot{top:55%;bottom:0;background-position:0 100%}
 .sp-top{top:0;height:55%;background-position:0 0;transform-origin:50% 100%;transform-style:preserve-3d;backface-visibility:hidden;animation:spopen 1.1s cubic-bezier(.3,.8,.25,1.05) .2s both}
-.sp-back{position:absolute;left:0;right:0;top:0;height:55%;background:url("images/slip.webp") no-repeat 0 0/100% auto;transform-origin:50% 100%;transform:rotateX(180deg) scaleY(-1);filter:brightness(.72) sepia(.2);backface-visibility:hidden;animation:spback 1.1s cubic-bezier(.3,.8,.25,1.05) .2s both}
+.sp-back{position:absolute;left:0;right:0;top:0;height:55%;background:url("slip.webp") no-repeat 0 0/100% auto;transform-origin:50% 100%;transform:rotateX(180deg) scaleY(-1);filter:brightness(.72) sepia(.2);backface-visibility:hidden;animation:spback 1.1s cubic-bezier(.3,.8,.25,1.05) .2s both}
 @keyframes spopen{from{transform:rotateX(-180deg)}to{transform:rotateX(0)}}
 @keyframes spback{from{transform:rotateX(0deg) scaleY(-1)}to{transform:rotateX(180deg) scaleY(-1)}}
 .sp-name{position:absolute;left:8%;right:8%;top:14%;height:34%;display:grid;place-items:center;text-align:center;font-family:"Caveat","Marck Script",cursive;font-weight:600;color:#3b3631;opacity:.86;mix-blend-mode:multiply;line-height:1;transform:rotate(-4deg);letter-spacing:.01em;text-shadow:0 0 1px rgba(40,35,30,.4);white-space:nowrap}
@@ -994,7 +994,7 @@ section{overflow-x:clip}
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="kicker">Добро пожаловать в Панем</div>
     <h1 class="vol hero-title"><span>Голодные</span><span>игры</span></h1>
-    <div class="hl hl-fg" aria-hidden="true"><img class="emblem" src="images/emblem.webp" fetchpriority="high" decoding="async" alt="" width="1250" height="1351"></div>
+    <div class="hl hl-fg" aria-hidden="true"><img class="emblem" src="emblem.webp" fetchpriority="high" decoding="async" alt="" width="1250" height="1351"></div>
     <canvas id="embers" aria-hidden="true"></canvas>
     <div class="letterbox" aria-hidden="true"></div>
   </div>
@@ -1026,7 +1026,7 @@ section{overflow-x:clip}
     <h2 class="vol-fire">Из какого ты дистрикта?</h2>
     <p class="lead" style="margin-top:18px">Ответь на одиннадцать вопросов, и Капитолий определит, откуда ты родом. Потом шар вытянет твоё имя, и ты пройдёшь это путешествие трибутом своего дистрикта.</p>
     <div class="reap-game">
-      <div class="bowl" id="bowl" aria-hidden="true"><img src="images/bowl.webp" decoding="async" alt="" width="1000" height="1200"><i class="fly"></i><div class="bowl-glow"></div></div>
+      <div class="bowl" id="bowl" aria-hidden="true"><img src="bowl.webp" decoding="async" alt="" width="1000" height="1200"><i class="fly"></i><div class="bowl-glow"></div></div>
       <div class="reap-form" id="reapForm">
         <label for="tribName">Имя трибута</label>
         <input id="tribName" type="text" maxlength="24" placeholder="Например, Евгения" autocomplete="off">
@@ -1080,7 +1080,7 @@ section{overflow-x:clip}
 <!-- ============ 2. ПАНЕМ ============ -->
 <section class="has-cover panem" id="panem">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/parade.jpg" style="background-image:url('images/blur-parade.webp');background-position:center 40%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="parade.jpg" style="background-image:url('blur-parade.webp');background-position:center 40%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">01</span>
@@ -1096,7 +1096,7 @@ section{overflow-x:clip}
 
     <div class="map-box rv">
       <div class="map-stage" id="map">
-        <img src="images/map-panem.jpg" decoding="async" alt="Карта Панема с гербами дистриктов в огненной палитре" width="1425" height="1250">
+        <img src="map-panem.jpg" decoding="async" alt="Карта Панема с гербами дистриктов в огненной палитре" width="1425" height="1250">
         <div class="lava lava-glow" aria-hidden="true"></div>
         <div class="lava lava-core" aria-hidden="true"></div>
         <canvas class="map-sparks" id="mapSparks" aria-hidden="true"></canvas>
@@ -1113,7 +1113,7 @@ section{overflow-x:clip}
     </div>
 
     <div class="capitol-row">
-      <div class="capitol-img ph rv" data-img="04" data-label="images/04 — Капитолий"></div>
+      <div class="capitol-img ph rv" data-img="04" data-label="04 — Капитолий"></div>
       <div class="note-card rv">
         <div class="cap-head"><div class="ph cap-seal" data-img="capitol-seal" data-label=""></div><div><div class="eyebrow">Капитолий</div>
         <h3>Город, который не видит</h3></div></div>
@@ -1123,7 +1123,7 @@ section{overflow-x:clip}
     </div>
 
     <div class="d13-row rv">
-      <div class="ph d13-img" data-img="hq-d13" data-label="images/d13"></div>
+      <div class="ph d13-img" data-img="hq-d13" data-label="d13"></div>
       <div class="note-card d13">
         <div class="eyebrow">Дистрикт 13</div>
         <h3>Мёртвый, который выжил</h3>
@@ -1136,7 +1136,7 @@ section{overflow-x:clip}
 <!-- ============ КАК ПОЯВИЛИСЬ ИГРЫ ============ -->
 <section class="has-cover origin" id="origin">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-capitol-before-1.jpg" style="background-image:url('images/blur-hq-capitol-before-1.webp');background-position:center 30%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-capitol-before-1.jpg" style="background-image:url('blur-hq-capitol-before-1.webp');background-position:center 30%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">02</span>
@@ -1149,7 +1149,7 @@ section{overflow-x:clip}
   
   <div class="wrap">
     <div class="origin-grid">
-      <div class="ph origin-img rv" data-img="highbottom" data-label="images/highbottom — Каска Хайботтом"></div>
+      <div class="ph origin-img rv" data-img="highbottom" data-label="highbottom — Каска Хайботтом"></div>
       <div class="rv origin-txt">
         <p>Голодные игры придумал не президент и не генерал, а студент. Каска Хайботтом учился в университете вместе с Крассом Сноу, отцом Кориолана. Однажды, напившись, он набросал для профессора доктора Гол самое жестокое наказание для побеждённых дистриктов, какое смог придумать: каждый год забирать у них детей и заставлять их убивать друг друга на арене.</p>
         <p>Это была злая пьяная шутка. Но Красс нашёл записи и отправил их доктору Гол. Ей идея понравилась, и после Тёмных дней шутка стала законом Панема.</p>
@@ -1169,7 +1169,7 @@ section{overflow-x:clip}
 <!-- ============ 3. ЖАТВА ============ -->
 <section class="has-cover" id="rules">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-zhatva.jpg" style="background-image:url('images/blur-hq-zhatva.webp');background-position:center 45%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-zhatva.jpg" style="background-image:url('blur-hq-zhatva.webp');background-position:center 45%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">03</span>
@@ -1184,9 +1184,9 @@ section{overflow-x:clip}
     <p class="lead" style="margin-top:20px">Раз в год на главной площади каждого дистрикта тянут два имени: мальчика и девочки от 12 до 18 лет. Каждый год имя добавляется ещё раз. Бедные семьи берут тессеры (паёк зерна и масла на человека) и платят за них новыми бумажками со своим именем.</p>
 
     <div class="reap-hero">
-      <div class="ph reap-main rv" data-img="hq-zhatva" data-label="images/zhatva — фото «жатва» из папки"></div>
+      <div class="ph reap-main rv" data-img="hq-zhatva" data-label="zhatva — фото «жатва» из папки"></div>
       <div class="reap-side">
-        <figure class="reap-full rv"><img src="images/06.jpg" decoding="async" alt="Эффи Тринкет на сцене Жатвы между Китнисс и Питом"></figure>
+        <figure class="reap-full rv"><img src="06.jpg" decoding="async" alt="Эффи Тринкет на сцене Жатвы между Китнисс и Питом"></figure>
         <div class="note-card rv">
           <p class="quote" style="font-size:1.4rem">«Я доброволец! Я хочу участвовать в Играх!»</p>
           <p class="muted">Вытянутого трибута может заменить доброволец того же пола. В богатых дистриктах (1, 2, 4) это делают ради славы. В 12-м до Китнисс так не поступал никто.</p>
@@ -1205,9 +1205,9 @@ section{overflow-x:clip}
       <div class="fork-res" data-for="b" hidden><b>Так поступил бы почти любой в 12-м.</b> До Китнисс здесь не вызывался никто: в бедных дистриктах Игры означают почти верную смерть. Но в книге выбор сделан иначе, и именно с него начинается история, которая сломает Капитолий.</div>
     </div>
     <div class="road">
-      <figure class="rv"><div class="ph" data-img="remake" data-label="images/remake"></div><figcaption><b>Центр преображения</b>Команда подготовки удаляет волосы, шлифует кожу и доводит трибута до «нулевой красоты», прежде чем за дело берётся стилист.</figcaption></figure>
-      <figure class="rv"><div class="ph" data-img="parade" data-label="images/parade"></div><figcaption><b>Парад колесниц</b>Трибутов провозят по главной улице Капитолия перед президентом. Первый шанс понравиться спонсорам.</figcaption></figure>
-      <figure class="rv"><div class="ph" data-img="training" data-label="images/training"></div><figcaption><b>Тренировочный центр</b>Три дня с оружием и инструкторами. За трибутами следят распорядители и соперники.</figcaption></figure>
+      <figure class="rv"><div class="ph" data-img="remake" data-label="remake"></div><figcaption><b>Центр преображения</b>Команда подготовки удаляет волосы, шлифует кожу и доводит трибута до «нулевой красоты», прежде чем за дело берётся стилист.</figcaption></figure>
+      <figure class="rv"><div class="ph" data-img="parade" data-label="parade"></div><figcaption><b>Парад колесниц</b>Трибутов провозят по главной улице Капитолия перед президентом. Первый шанс понравиться спонсорам.</figcaption></figure>
+      <figure class="rv"><div class="ph" data-img="training" data-label="training"></div><figcaption><b>Тренировочный центр</b>Три дня с оружием и инструкторами. За трибутами следят распорядители и соперники.</figcaption></figure>
     </div>
 
     <div class="steps">
@@ -1231,7 +1231,7 @@ section{overflow-x:clip}
 <!-- ============ 4. АРЕНЫ ============ -->
 <section class="has-cover" id="games">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-arena-50.jpg" style="background-image:url('images/blur-hq-arena-50.webp');background-position:center 60%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-arena-50.jpg" style="background-image:url('blur-hq-arena-50.webp');background-position:center 60%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">04</span>
@@ -1246,7 +1246,7 @@ section{overflow-x:clip}
     <p class="lead" style="margin-top:20px"><button class="jay" type="button" aria-label="Сойка-болтун"><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 14c4-1 7-4 10-8 1-2 3-4 6-4 2 0 3 1 4 2l4 1-3 2c0 4-2 8-7 10l3 5-5-3-2 3-1-4c-3 0-6-1-9-4z"/></svg></button> Из семидесяти пяти Игр на экране подробно показали четыре. Каждая меняет правила и людей, которые в ней выжили.</p>
     <div class="games">
       <article class="game rv">
-        <div class="ph" data-img="arena-10" data-label="images/arena-10"><span class="num">10</span></div>
+        <div class="ph" data-img="arena-10" data-label="arena-10"><span class="num">10</span></div>
         <div class="body">
           <div class="src">«Баллада о змеях и певчих птицах»</div>
           <h3>Разбитый стадион</h3>
@@ -1255,7 +1255,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="game rv">
-        <div class="ph" data-img="hq-arena-50" data-label="images/arena-50"><span class="num">50</span></div>
+        <div class="ph" data-img="hq-arena-50" data-label="arena-50"><span class="num">50</span></div>
         <div class="body">
           <div class="src">«Рассвет на Жатве»</div>
           <h3>Ядовитый рай</h3>
@@ -1264,7 +1264,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="game rv">
-        <div class="ph" data-img="hq-arena-74" data-label="images/arena-74 — фото 74-х Игр из папки"><span class="num">74</span></div>
+        <div class="ph" data-img="hq-arena-74" data-label="arena-74 — фото 74-х Игр из папки"><span class="num">74</span></div>
         <div class="body">
           <div class="src">«Голодные игры»</div>
           <h3>Лес и озеро</h3>
@@ -1273,7 +1273,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="game rv">
-        <div class="ph" data-img="arena-75" data-label="images/arena-75"><span class="num">75</span></div>
+        <div class="ph" data-img="arena-75" data-label="arena-75"><span class="num">75</span></div>
         <div class="body">
           <div class="src">«И вспыхнет пламя»</div>
           <h3>Часы</h3>
@@ -1298,7 +1298,7 @@ section{overflow-x:clip}
 <!-- ============ 5. ДИСТРИКТ 12 ============ -->
 <section class="has-cover d12" id="d12">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-katniss.jpg" style="background-image:url('images/blur-hq-katniss.webp');background-position:center 30%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-katniss.jpg" style="background-image:url('blur-hq-katniss.webp');background-position:center 30%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">05</span>
@@ -1315,7 +1315,7 @@ section{overflow-x:clip}
 
     <div class="victors">
       <article class="vic rv">
-        <div class="ph" data-img="lucy-gray" data-label="images/lucy-gray"></div>
+        <div class="ph" data-img="lucy-gray" data-label="lucy-gray"></div>
         <div class="yr">10-е Игры</div>
         <h3>Люси Грей Бэйрд</h3>
         <div class="vq"><button type="button" data-ok="1">Её имя подбросили</button><button type="button" data-ok="0">Вызвалась сама ради славы</button><button type="button" data-ok="0">Её выбрали голосованием</button></div>
@@ -1323,7 +1323,7 @@ section{overflow-x:clip}
         <p>Её имя подбросил мэр, отец Мэйфэр Липп. С Мэйфэр Люси Грей враждовала из-за парня, и мэр решил убрать соперницу дочери руками Капитолия. На Жатве она запела и сразу стала звездой Игр.</p>
       </article>
       <article class="vic rv">
-        <div class="ph" data-img="haymitch-young" data-label="images/haymitch-young — молодой Хеймитч из папки"></div>
+        <div class="ph" data-img="haymitch-young" data-label="haymitch-young — молодой Хеймитч из папки"></div>
         <div class="yr">50-е Игры</div>
         <h3>Хеймитч Эбернети</h3>
         <div class="vq"><button type="button" data-ok="0">Вызвался вместо брата</button><button type="button" data-ok="1">Заступился за девушку и занял место убитого</button><button type="button" data-ok="0">Проиграл пари миротворцам</button></div>
@@ -1331,7 +1331,7 @@ section{overflow-x:clip}
         <p>Его имя не вытянули. Вытянули Вудбайна Чанса, который бросился бежать, и миротворцы застрелили его на площади. Ленор Дав, девушка Хеймитча, бросилась на солдат, он закрыл её собой. Жатву переснял Плутарх, уже с Хеймитчем вместо погибшего.</p>
       </article>
       <article class="vic rv">
-        <div class="ph" data-img="katniss-2" data-label="images/katniss-12 — Китнисс из папки"></div>
+        <div class="ph" data-img="katniss-2" data-label="katniss-12 — Китнисс из папки"></div>
         <div class="yr">74-е Игры</div>
         <h3>Китнисс Эвердин</h3>
         <div class="vq"><button type="button" data-ok="0">Её имя подбросил мэр</button><button type="button" data-ok="1">Вышла вместо сестры</button><button type="button" data-ok="0">Заменила подругу</button></div>
@@ -1339,7 +1339,7 @@ section{overflow-x:clip}
         <p>Вытянули двенадцатилетнюю Прим, у которой была всего одна бумажка с именем. Китнисс вышла вместо сестры — первый доброволец в истории 12-го. Площадь в ответ молча подняла три пальца.</p>
       </article>
       <article class="vic rv">
-        <div class="ph" data-img="peeta" data-label="images/peeta"></div>
+        <div class="ph" data-img="peeta" data-label="peeta"></div>
         <div class="yr">75-е Игры</div>
         <h3>Пит Мелларк</h3>
         <div class="vq"><button type="button" data-ok="0">Его вытянули второй раз</button><button type="button" data-ok="0">Его выбрал Сноу</button><button type="button" data-ok="1">Вызвался вместо Хеймитча</button></div>
@@ -1367,7 +1367,7 @@ section{overflow-x:clip}
   <div class="reel" id="reel" tabindex="0" aria-roledescription="карусель" aria-label="Шесть историй, которых нет в фильмах">
     <div class="rl-stage">
       <article class="rl-slide on" data-i="0">
-        <div class="rl-img ill" style="background-image:url('images/ill-1.webp')"></div>
+        <div class="rl-img ill" style="background-image:url('ill-1.webp')"></div>
         <div class="rl-txt">
           <span class="rl-lbl">Только в книге</span>
           <span class="rl-num">01</span>
@@ -1376,7 +1376,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="rl-slide" data-i="1">
-        <div class="rl-img ill" style="background-image:url('images/ill-2.webp')"></div>
+        <div class="rl-img ill" style="background-image:url('ill-2.webp')"></div>
         <div class="rl-txt">
           <span class="rl-lbl">Только в книге</span>
           <span class="rl-num">02</span>
@@ -1385,7 +1385,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="rl-slide" data-i="2">
-        <div class="rl-img ill" style="background-image:url('images/ill-3.webp')"></div>
+        <div class="rl-img ill" style="background-image:url('ill-3.webp')"></div>
         <div class="rl-txt">
           <span class="rl-lbl">Только в книге</span>
           <span class="rl-num">03</span>
@@ -1394,7 +1394,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="rl-slide" data-i="3">
-        <div class="rl-img ill" style="background-image:url('images/ill-4.webp')"></div>
+        <div class="rl-img ill" style="background-image:url('ill-4.webp')"></div>
         <div class="rl-txt">
           <span class="rl-lbl">Только в книге</span>
           <span class="rl-num">04</span>
@@ -1403,7 +1403,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="rl-slide" data-i="4">
-        <div class="rl-img ill" style="background-image:url('images/ill-5.webp')"></div>
+        <div class="rl-img ill" style="background-image:url('ill-5.webp')"></div>
         <div class="rl-txt">
           <span class="rl-lbl">Только в книге</span>
           <span class="rl-num">05</span>
@@ -1412,7 +1412,7 @@ section{overflow-x:clip}
         </div>
       </article>
       <article class="rl-slide" data-i="5">
-        <div class="rl-img ill" style="background-image:url('images/ill-6.webp')"></div>
+        <div class="rl-img ill" style="background-image:url('ill-6.webp')"></div>
         <div class="rl-txt">
           <span class="rl-lbl">Только в книге</span>
           <span class="rl-num">06</span>
@@ -1435,7 +1435,7 @@ section{overflow-x:clip}
 <!-- ============ 7. ИГРЫ ЗА КАДРОМ ============ -->
 <section class="has-cover unseen" id="unseen">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-g-25.jpg" style="background-image:url('images/blur-hq-g-25.webp');background-position:center 40%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-g-25.jpg" style="background-image:url('blur-hq-g-25.webp');background-position:center 40%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">07</span>
@@ -1449,10 +1449,10 @@ section{overflow-x:clip}
   <div class="wrap">
     <p class="lead" style="margin-top:20px">В книгах то и дело упоминаются чужие Игры: в воспоминаниях Китнисс, в интервью, в записях, которые смотрят перед Квартальной бойней. Здесь только то, что написано у Коллинз.</p>
     <div class="useen-grid">
-      <article class="ug rv"><div class="ph" data-img="hq-g-25" data-label="images/g-25"></div><div class="b"><div class="row"><span class="no">25</span><span class="src">«И вспыхнет пламя»</span></div><h3>Первая Квартальная бойня</h3><p>Чтобы напомнить, что восстание было их выбором, дистрикты сами голосовали, кого из детей отправить на арену.</p></div></article>
-      <article class="ug rv"><div class="ph" data-img="g-70" data-label="images/g-70 — Энни"></div><div class="b"><div class="row"><span class="no">70</span><span class="src">«И вспыхнет пламя»</span></div><h3>Энни Креста</h3><p>На её глазах обезглавили напарника, и она пряталась до конца. Потом прорвало плотину, арену затопило, а лучше всех плавала девушка из рыбацкого 4-го.</p></div></article>
-      <article class="ug rv"><div class="ph" data-img="g-titus" data-label="images/g-titus" style="background-position:center 32%"></div><div class="b"><div class="row"><span class="no">?</span><span class="src">«Голодные игры»</span></div><h3>Тит из 6-го</h3><p>Обезумев на арене, начал есть убитых. Капитолию такое шоу не понравилось, и распорядители устроили лавину, «случайно» его похоронившую.</p></div></article>
-      <article class="ug rv"><div class="ph" data-img="g-frozen" data-label="images/g-frozen"></div><div class="b"><div class="row"><span class="no">?</span><span class="src">«Голодные игры»</span></div><h3>Ледяная пустошь</h3><p>Китнисс вспоминает Игры, где арена была замёрзшей, и трибуты умирали не от оружия, а от холода.</p></div></article>
+      <article class="ug rv"><div class="ph" data-img="hq-g-25" data-label="g-25"></div><div class="b"><div class="row"><span class="no">25</span><span class="src">«И вспыхнет пламя»</span></div><h3>Первая Квартальная бойня</h3><p>Чтобы напомнить, что восстание было их выбором, дистрикты сами голосовали, кого из детей отправить на арену.</p></div></article>
+      <article class="ug rv"><div class="ph" data-img="g-70" data-label="g-70 — Энни"></div><div class="b"><div class="row"><span class="no">70</span><span class="src">«И вспыхнет пламя»</span></div><h3>Энни Креста</h3><p>На её глазах обезглавили напарника, и она пряталась до конца. Потом прорвало плотину, арену затопило, а лучше всех плавала девушка из рыбацкого 4-го.</p></div></article>
+      <article class="ug rv"><div class="ph" data-img="g-titus" data-label="g-titus" style="background-position:center 32%"></div><div class="b"><div class="row"><span class="no">?</span><span class="src">«Голодные игры»</span></div><h3>Тит из 6-го</h3><p>Обезумев на арене, начал есть убитых. Капитолию такое шоу не понравилось, и распорядители устроили лавину, «случайно» его похоронившую.</p></div></article>
+      <article class="ug rv"><div class="ph" data-img="g-frozen" data-label="g-frozen"></div><div class="b"><div class="row"><span class="no">?</span><span class="src">«Голодные игры»</span></div><h3>Ледяная пустошь</h3><p>Китнисс вспоминает Игры, где арена была замёрзшей, и трибуты умирали не от оружия, а от холода.</p></div></article>
     </div>
     <p class="muted" style="font-size:.8rem;margin-top:16px">«?» — номер этих Игр в книгах не указан.</p>
   </div>
@@ -1461,7 +1461,7 @@ section{overflow-x:clip}
 <!-- ============ КАПИТОЛИЙ НЕ ВИДИТ ============ -->
 <section class="has-cover" id="blind">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-capitol-before-2.jpg" style="background-image:url('images/blur-hq-capitol-before-2.webp');background-position:center 42%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-capitol-before-2.jpg" style="background-image:url('blur-hq-capitol-before-2.webp');background-position:center 42%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">08</span>
@@ -1474,7 +1474,7 @@ section{overflow-x:clip}
   
   <div class="wrap">
     <div class="feature" style="margin-top:0">
-      <div class="feat-img ph rv" data-img="effie-young" data-label="images/effie-young"></div>
+      <div class="feat-img ph rv" data-img="effie-young" data-label="effie-young"></div>
       <div class="txt rv">
         <p>Молодая Эффи Тринкет — совсем не злодейка. Она искренне помогает Хеймитчу, заботится о нём, радуется его успехам. Именно поэтому она так страшна как пример: доброта уживается в ней с полной уверенностью, что Игры — это нормально.</p>
         <p>Капитолийцев с рождения учат, что Жатва — справедливая расплата за Тёмные дни, а трибуты — участники великого состязания. Они никогда не были в шахтах 12-го, не знают про тессеры и голод. Игры для них — сезон моды, ставок и праздников.</p>
@@ -1489,7 +1489,7 @@ section{overflow-x:clip}
 <!-- ============ МОДА: ЛЮСИ ГРЕЙ И КАПИТОЛИЙ ============ -->
 <section class="has-cover fashion" id="fashion">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/capitol-after-1.jpg" style="background-image:url('images/blur-capitol-after-1.webp');background-position:center 35%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="capitol-after-1.jpg" style="background-image:url('blur-capitol-after-1.webp');background-position:center 35%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">09</span>
@@ -1507,14 +1507,14 @@ section{overflow-x:clip}
       <div class="era-tag t-before">До</div>
       <div class="era-tag t-after">После</div>
       <div class="era-col before">
-        <div class="ph rv" data-img="hq-capitol-before-1" data-label="images/capitol-before-1"></div>
-        <div class="ph rv" data-img="hq-capitol-before-2" data-label="images/capitol-before-2"></div>
+        <div class="ph rv" data-img="hq-capitol-before-1" data-label="capitol-before-1"></div>
+        <div class="ph rv" data-img="hq-capitol-before-2" data-label="capitol-before-2"></div>
       </div>
-      <div class="ph era-lucy rv" data-img="lucy-dress" data-label="images/lucy-dress"></div>
+      <div class="ph era-lucy rv" data-img="lucy-dress" data-label="lucy-dress"></div>
       <div class="era-col after">
-        <div class="ph rv" data-img="capitol-after-1" data-label="images/capitol-after-1"></div>
-        <div class="ph rv" data-img="capitol-after-2" data-label="images/capitol-after-2"></div>
-        <div class="ph rv" data-img="capitol-after-3" data-label="images/capitol-after-3"></div>
+        <div class="ph rv" data-img="capitol-after-1" data-label="capitol-after-1"></div>
+        <div class="ph rv" data-img="capitol-after-2" data-label="capitol-after-2"></div>
+        <div class="ph rv" data-img="capitol-after-3" data-label="capitol-after-3"></div>
       </div>
       <div class="era-cap rv">
         <b>Радужное платье</b>
@@ -1523,7 +1523,7 @@ section{overflow-x:clip}
     </div>
 
     <div class="drusilla">
-      <div class="ph dru-img rv" data-img="hq-drusilla" data-label="images/drusilla — Друзилла"></div>
+      <div class="ph dru-img rv" data-img="hq-drusilla" data-label="drusilla — Друзилла"></div>
       <div class="rv dru-txt">
         <span class="pill">50-е Игры · сопровождающая 12-го</span> <button class="jay" type="button" aria-label="Сойка-болтун"><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 14c4-1 7-4 10-8 1-2 3-4 6-4 2 0 3 1 4 2l4 1-3 2c0 4-2 8-7 10l3 5-5-3-2 3-1-4c-3 0-6-1-9-4z"/></svg></button>
         <h3>Друзилла Сикл: зачем ходить самой?</h3>
@@ -1538,7 +1538,7 @@ section{overflow-x:clip}
 <!-- ============ 11. ФИНАЛ ============ -->
 <section class="has-cover finale" id="finale">
   <div class="cover" data-cover>
-    <div class="cv-img" data-full="images/hq-d13.jpg" style="background-image:url('images/blur-hq-d13.webp');background-position:center 40%" aria-hidden="true"></div>
+    <div class="cv-img" data-full="hq-d13.jpg" style="background-image:url('blur-hq-d13.webp');background-position:center 40%" aria-hidden="true"></div>
     <div class="cv-shade" aria-hidden="true"></div>
     <div class="cv-in wrap">
       <span class="cv-num" aria-hidden="true">10</span>
@@ -1561,7 +1561,7 @@ section{overflow-x:clip}
     </div>
     <div class="coin">
       <div class="rv" style="display:grid;gap:18px">
-        <div class="feat-img ph" data-img="coin" data-label="images/coin — президент Альма Койн"></div>
+        <div class="feat-img ph" data-img="coin" data-label="coin — президент Альма Койн"></div>
         <p>Президент 13-го дистрикта Альма Койн возглавила восстание и сделала Китнисс Сойкой-пересмешницей. Она дала повстанцам армию, планолёты и оружие. Но символ ей нужен был послушным, а победа — личной.</p>
         <p class="quote" style="font-size:1.35rem">Койн не собиралась отменять Игры. Она хотела сменить тех, кто в них умирает.</p>
       </div>
@@ -1640,14 +1640,14 @@ const DISTRICTS = [
 ];
 const MAP_W=570, MAP_H=500;
 
-/* ===== Загрузка фото: images/<имя>.jpg|.jpeg|.png|.webp ===== */
+/* ===== Загрузка фото: <имя>.jpg|.jpeg|.png|.webp ===== */
 const EXT=["jpg","jpeg","png","webp","JPG","PNG"];
 function findImage(name){
   return new Promise(res=>{
     let i=0;
     const next=()=>{
       if(i>=EXT.length) return res(null);
-      const url=`images/${name}.${EXT[i++]}`, im=new Image();
+      const url=`${name}.${EXT[i++]}`, im=new Image();
       im.onload=()=>res(url); im.onerror=next; im.src=url;
     };
     next();
@@ -1655,7 +1655,7 @@ function findImage(name){
 }
 function hydrate(el){
   const name=el.dataset.img; if(!name) return;
-  const u=`images/${name}.jpg`, im=new Image(); im.decoding="async";
+  const u=`${name}.jpg`, im=new Image(); im.decoding="async";
   im.onload=()=>{el.style.backgroundImage=`url("${u}")`;el.classList.add("loaded");};
   im.onerror=()=>{ findImage(name).then(v=>v||(el.dataset.fallback?findImage(el.dataset.fallback):null)).then(v=>{ if(v){el.style.backgroundImage=`url("${v}")`;el.classList.add("loaded");} }); };
   im.src=u;
@@ -1695,7 +1695,7 @@ const ICONS={
 DISTRICTS.forEach(d=>{
   const b=document.createElement("button");
   b.type="button"; b.className="spot"+(d.n==="C"?" cap":"");
-  b.innerHTML=`<img class="seal-img" src="images/seal-${d.n}.webp" alt="" width="260" height="318" draggable="false">`;
+  b.innerHTML=`<img class="seal-img" src="seal-${d.n}.webp" alt="" width="260" height="318" draggable="false">`;
   b.style.left=(d.x/MAP_W*100)+"%"; b.style.top=(d.y/MAP_H*100)+"%";
   b.setAttribute("aria-label",(d.n==="C"?"Капитолий":"Дистрикт "+d.n)+": "+d.tag);
   b.addEventListener("mouseenter",()=>showTip(d,b));
@@ -1887,7 +1887,7 @@ function showSlip(){
 const QUIZ=[["Что ты схватишь у Рога изобилия?", [["Лук и колчан стрел", {"12": 3, "11": 1}], ["Топор", {"7": 3, "10": 1}], ["Рюкзак с проводами и инструментами", {"3": 3, "5": 1}], ["Ничего: убегу и спрячусь, а там разберусь", {"5": 3, "9": 1}]]], ["Свободный день. Как ты его проведёшь?", [["У воды: плавать, рыбачить, смотреть на волны", {"4": 3, "10": 1}], ["Шопинг, салон и красивые фото", {"1": 3, "C": 1}], ["Мастерю что-то руками: шью, рисую, чиню", {"8": 3, "3": 1}], ["Тренировка до седьмого пота", {"2": 3, "7": 1}]]], ["Что для тебя важнее всего?", [["Семья и близкие", {"11": 3, "12": 1}], ["Победа и признание", {"1": 3, "2": 1}], ["Свобода и дорога: не сидеть на месте", {"6": 3, "7": 1, "4": 1}], ["Порядок и справедливость", {"13": 3, "9": 1}]]], ["Кто ты в команде?", [["Лидер с планом на всё", {"13": 3, "2": 1}], ["Мозг, который решает задачи", {"3": 3, "5": 1}], ["Душа компании, которая всех мирит", {"4": 3, "C": 1}], ["Тот, кто молча делает всю работу", {"9": 3, "10": 1, "8": 1}]]], ["Твоё имя вытянули на Жатве. Первая мысль?", [["Это мой шанс прославиться", {"2": 3, "1": 1}], ["Страшно, но я буду бороться за тех, кто ждёт дома", {"12": 3, "8": 1}], ["Как обмануть систему?", {"5": 3, "13": 1}], ["Нужно срочно найти союзников", {"11": 3, "4": 1}]]], ["Какой подарок спонсоров обрадует тебя больше всего?", [["Лекарство", {"10": 3, "11": 1, "8": 1}], ["Еда и вода", {"9": 3, "12": 1}], ["Оружие", {"2": 3, "7": 1}], ["Карта арены", {"6": 3, "3": 1}]]], ["Какой пейзаж тебе ближе?", [["Море и пляж", {"4": 3, "6": 1}], ["Лес и горы", {"7": 3, "12": 1}], ["Город, огни, небоскрёбы", {"C": 3, "1": 1}], ["Поля и фермы", {"10": 3, "11": 1, "9": 1}]]], ["Какое дело тебе по душе?", [["Электричество, техника, всё, что работает от тока", {"5": 3, "3": 1}], ["Драгоценности и красивые вещи", {"1": 3, "C": 1}], ["Шить и создавать одежду", {"8": 3, "C": 1}], ["Возиться с животными", {"10": 3, "11": 1}]]], ["Как ты справляешься со стрессом?", [["Держу всё в себе и просто действую", {"12": 3, "13": 1}], ["Говорю прямо всё, что думаю", {"7": 3, "1": 1}], ["Ухожу с головой в работу или учёбу", {"3": 3, "9": 1}], ["Иду к друзьям, пою, танцую", {"11": 3, "4": 1}]]], ["Какой звук тебе приятнее всего?", [["Гудок поезда и стук колёс", {"6": 3, "5": 1}], ["Аплодисменты и вспышки камер", {"C": 3, "2": 1}], ["Шелест листьев и пение птиц", {"7": 1, "11": 1, "12": 1}], ["Тишина подземного бункера", {"13": 2, "3": 1}]]], ["Твой план насчёт Капитолия?", [["Сжечь дотла", {"8": 3, "7": 1}], ["Переехать туда жить", {"C": 3, "1": 1}], ["Перехитрить его изнутри", {"13": 3, "5": 1}], ["Растить хлеб и жить своей жизнью, лишь бы не трогали", {"9": 3, "10": 1}]]]];
 const QRES={"1": ["Роскошь любит тебя", "Ты замечаешь красоту там, где другие проходят мимо, и умеешь держаться так, что все смотрят на тебя. Первый дистрикт живёт ближе всех к Капитолию и растит профи, которые с детства готовятся к Играм.", "Ты как профи из 1-го: блеск, уверенность и готовность к славе.", [["games", "Арены"], ["fashion", "Мода и статус"]]], "2": ["Камень и сталь", "Дисциплина, сила и верность — твои главные козыри. Второй дистрикт добывает камень, делает оружие и даёт Панему миротворцев, а его профи почти всегда в числе фаворитов.", "Ты как Катон и Энобария: с тобой лучше дружить, чем соперничать.", [["games", "Арены"], ["rules", "Жатва"]]], "3": ["Ум вместо оружия", "Ты решаешь задачи, перед которыми другие сдаются, и видишь систему там, где остальные видят хаос. Третий дистрикт делает электронику и технику для всего Панема.", "Ты как Бити: на арене побеждает тот, кто думает, а не тот, кто сильнее.", [["games", "Арены"], ["unseen", "За кадром"]]], "4": ["Море внутри", "В тебе есть обаяние, свобода и верность своим людям. Четвёртый дистрикт живёт морем, и его трибуты лучше всех плавают, вяжут сети и метают трезубцы.", "Ты как Финник Одэйр: очаровываешь всех вокруг, но настоящее сердце открываешь немногим.", [["games", "Арены"], ["bookfilm", "Только в книгах"]]], "5": ["Тихая энергия", "Твоя сила — хитрость и наблюдательность: ты умеешь выживать там, где другие идут напролом. Пятый дистрикт производит электричество для всего Панема.", "Ты как Лисичка: никто не принимает тебя всерьёз, пока ты не оказываешься в финале.", [["games", "Арены"], ["panem", "Карта Панема"]]], "6": ["Всегда в пути", "Тебе тесно на одном месте: дороги, поезда и новые города — твоя стихия. Шестой дистрикт отвечает за транспорт, по его путям движется весь Панем.", "Ты как поезд до Капитолия: тебя не остановить, и ты всегда знаешь, куда едешь.", [["panem", "Карта Панема"], ["origin", "Начало"]]], "7": ["Лес не прощает", "Ты говоришь прямо, не боишься конфликтов и не терпишь фальши. Седьмой дистрикт валит лес, и его трибуты лучше всех обращаются с топором.", "Ты как Джоанна Мэйсон: дерзость, острый язык и топор, которого боятся все.", [["games", "Арены"], ["finale", "Финал"]]], "8": ["Нить восстания", "У тебя золотые руки и тихое упрямство. Восьмой дистрикт шьёт ткани для всего Панема, и именно здесь одним из первых вспыхнуло восстание.", "Ты как жители 8-го: со стороны всё спокойно, но, если загоришься, вспыхнет всё вокруг.", [["finale", "Финал"], ["fashion", "Мода и статус"]]], "9": ["Хлеб Панема", "На тебя всегда можно положиться: спокойствие и надёжность у тебя в крови. Девятый дистрикт выращивает зерно, без которого Капитолий остался бы без хлеба.", "Ты самый загадочный дистрикт: о 9-м почти ничего не рассказано, а значит, твоя история ещё не написана.", [["panem", "Карта Панема"], ["rules", "Жатва"]]], "10": ["Сердце фермы", "В тебе много терпения и заботы, а живых существ ты чувствуешь лучше, чем людей. Десятый дистрикт разводит скот и кормит мясом весь Панем.", "Ты как трибуты 10-го: твою силу недооценивают, пока не станет поздно.", [["panem", "Карта Панема"], ["games", "Арены"]]], "11": ["Песня полей", "Доброта и умение поддержать в самый тёмный момент — твои главные силы. Одиннадцатый дистрикт выращивает урожай для Капитолия под строгим надзором миротворцев.", "Ты как Рута: в тебе столько света, что тебя запомнит весь Панем.", [["bookfilm", "Только в книгах"], ["games", "Арены"]]], "12": ["Огонь из шахт", "Упрямство, независимость и готовность на всё ради тех, кого любишь, — это про тебя. Двенадцатый дистрикт — самый бедный, он добывает уголь и подарил Панему Сойку-пересмешницу.", "Ты как Китнисс Эвердин: не стремишься в герои, но становишься искрой, от которой загорается всё.", [["d12", "Дистрикт 12"], ["bookfilm", "Только в книгах"]]], "13": ["Под землёй", "Ты стратег: продумываешь всё наперёд, ценишь порядок и умеешь хранить тайны. Тринадцатый дистрикт официально уничтожен, но десятилетиями живёт под землёй и готовит восстание.", "Ты как Альма Койн: холодный ум, железная воля и план на годы вперёд.", [["finale", "Финал"], ["origin", "Начало"]]], "C": ["Гражданин Капитолия", "Тебя тянет к свету, моде и красивой жизни, и ты умеешь быть в центре внимания. Ты не из дистриктов: твой дом — Капитолий, где Игры — главное шоу года.", "Ты как Эффи Тринкет: много блеска, звонкий голос и сердце добрее, чем кажется.", [["fashion", "Мода и статус"], ["blind", "Капитолий не видит"]]]};
 let qz=null;
-const sealOf=d=>`images/seal-${d}.webp`;
+const sealOf=d=>`seal-${d}.webp`;
 function qzShow(){ const q=QUIZ[qz.i];
   $("qzNum").textContent=`Вопрос ${qz.i+1} из ${QUIZ.length}`; $("qzBar").style.width=(qz.i/QUIZ.length*100)+"%";
   $("qzQ").textContent=q[0]; $("qzBack").hidden=qz.i===0;
